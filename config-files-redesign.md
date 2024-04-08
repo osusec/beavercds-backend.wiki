@@ -3,8 +3,18 @@
 ```yaml
 flag_regex: dam{[a-zA-Z...]}
 
-registry: registry.example.com/damctf
-# used e.g. $REGISTRY/chal-name:{prod,staging}
+registry:
+  domain: registry.example.com/damctf
+  # then environment variables e.g. REG_USER/REG_PASS
+  user: admin
+  pass: admin
+  # or alternatively (not both above and below)
+  build:
+    user:
+    pass:
+  cluster:
+    user:
+    pass:
 
 defaults:
   resources: { cpu: , mem: }
@@ -23,10 +33,11 @@ points:
     min: 0
     max: 1337
 
-environments:
+profiles:
   # configure per-environment credentials etc
   $PROFILE:
     frontend_url: x
+    # or environment var (recommended): FRONTEND_TOKEN_$PROFILE=aWYgeW91IGRlY29kZW9kQgdGhpcyB5b3UncmUgcHJvYmFibHkgZ2F5IG9yIHNtdGgK
     frontend_token: y
     challenges_domain: fqdn
     kubeconfig: path/to/kubeconfig
