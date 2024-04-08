@@ -4,7 +4,7 @@
 
 all have corresponding environment variables as well
 
-- `-h`/`--help` - yuh
+- `-h`/`--help` - yuh (on base command and subcommands)
 - `-v(vv)`/`--log-level` - message verbosity
 - `--profile $PROFILE` - deployment profile specified in `rcds.yaml`
 
