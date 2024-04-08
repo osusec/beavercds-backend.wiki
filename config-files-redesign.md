@@ -1,10 +1,13 @@
-## `/rcds.yaml`
+## `rcds.yaml`
 
 ```yaml
 flag_regex: dam{[a-zA-Z...]}
 
 registry: registry.example.com/damctf
 # used e.g. $REGISTRY/chal-name:{prod,staging}
+
+defaults:
+  resources: { cpu: mem: }
 
 deploy:
   # control challenge deployment status explicitly per environment/profile
