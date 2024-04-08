@@ -19,6 +19,7 @@
     - top-level key in `challenge.yaml`
 - external dns stuffs
   - subdomain records take precedence over wildcards
+- rollback to previous deployment
 
 ## rCTF/frontend
 
