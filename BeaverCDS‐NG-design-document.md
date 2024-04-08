@@ -11,3 +11,8 @@ deploys challenges to cluster. optional --build. renders templates for challenge
 ## `rcds validate`
 
 checks and validates settings in all all config files (cds.yaml, challenge.yamls).
+
+# `challenge.yaml` fields
+
+- `flag.verifier`? (custom verification function, would need to be heavily locked down for security)
+  - not shell scripts (Haskell/OCaml? :P)
