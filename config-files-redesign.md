@@ -72,6 +72,7 @@ flag:
   regex: /dam{[ab]+}/
   verifier: # program to verify flag validity (not shell scripts cause security, Haskell/OCaml? :P)
 
+# on-disk files or CI-generated zip of build artifacts?
 provide:
   - file1
 
