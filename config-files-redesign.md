@@ -80,7 +80,7 @@ pods:
   - name: string
     build: # in the style of docker-compose
     env: # docker compose style
-    resources: # optional; also TBD
+    resources: # optional; see global config, also TBD
     replicas: num
     ports:
       # 1 port per entry
