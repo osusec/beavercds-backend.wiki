@@ -80,6 +80,7 @@ pods:
   - name: string
     build: # in the style of docker-compose
     env: # docker compose style
+    resources: # optional; also TBD
     replicas: num
     ports:
       # 1 port per entry
@@ -87,4 +88,5 @@ pods:
         expose:
           tcp: port
           http: subdomain:port # or fqdn
+    volume: /path/in/container # optional; provider-dependent
 ```
