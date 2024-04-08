@@ -14,5 +14,16 @@ checks and validates settings in all all config files (cds.yaml, challenge.yamls
 
 # `challenge.yaml` fields
 
-- `flag.verifier`? (custom verification function, would need to be heavily locked down for security)
-  - not shell scripts (Haskell/OCaml? :P)
+```yaml
+name: string
+author: person
+description: also string
+
+flag:
+  file:
+  text:
+  regex:
+  verifier: # program to verify flag validity (not shell scripts cause security, Haskell/OCaml? :P)
+
+provide: [list, of, stuff]
+```
