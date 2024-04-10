@@ -37,7 +37,7 @@ profiles:
   # configure per-environment credentials etc
   $PROFILE:
     frontend_url: x
-    # or environment var (recommended): FRONTEND_TOKEN_$PROFILE=aWYgeW91IGRlY29kZW9kQgdGhpcyB5b3UncmUgcHJvYmFibHkgZ2F5IG9yIHNtdGgK
+    # or environment var (recommended): FRONTEND_TOKEN_$PROFILE=secretsecretsecret
     frontend_token: y
     challenges_domain: fqdn
     kubeconfig: path/to/kubeconfig
