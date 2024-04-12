@@ -80,9 +80,9 @@ provide:
 # each individual pod is gonna allow only 1 container for now
 pods:
   - name: string
-    build: # in the style of docker-compose
+    build: {} # in the style of docker-compose
     image: # if using external image (not building)
-    env: # optional, docker compose style
+    env: {} # optional, docker compose style
     resources: # optional; see global config, also TBD
     replicas: num # default: 1?
     ports:
