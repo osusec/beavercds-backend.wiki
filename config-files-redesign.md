@@ -16,7 +16,8 @@ registry:
     user:
     pass:
 
-defaults: 
+defaults:
+  difficulty: 1 
   resources: { cpu: , memory: }
 
 deploy:
