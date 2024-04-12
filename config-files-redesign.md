@@ -16,7 +16,7 @@ registry:
     user:
     pass:
 
-defaults:
+defaults: 
   resources: { cpu: , mem: }
 
 deploy:
@@ -62,6 +62,7 @@ description: also string
 
 # used for point values in rcds.yaml
 # 0 for survey/rules chal?
+# default: 1
 difficulty: 1
 
 # alternatively, flag: dam{wtf}
@@ -80,13 +81,13 @@ provide:
 pods:
   - name: string
     build: # in the style of docker-compose
-    env: # docker compose style
+    env: # optional, docker compose style
     resources: # optional; see global config, also TBD
-    replicas: num
+    replicas: num # default: 1?
     ports:
       # 1 port per entry
       - internal: number
-        expose:
+        expose: # if should be public
           tcp: port
           http: subdomain:port # or fqdn
     volume: /path/in/container # optional; provider-dependent
