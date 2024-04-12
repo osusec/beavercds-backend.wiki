@@ -81,6 +81,7 @@ provide:
 pods:
   - name: string
     build: # in the style of docker-compose
+    image: # if using external image (not building)
     env: # optional, docker compose style
     resources: # optional; see global config, also TBD
     replicas: num # default: 1?
