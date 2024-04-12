@@ -17,7 +17,7 @@ registry:
     pass:
 
 defaults: 
-  resources: { cpu: , mem: }
+  resources: { cpu: , memory: }
 
 deploy:
   # control challenge deployment status explicitly per environment/profile
