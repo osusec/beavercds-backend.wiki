@@ -43,6 +43,11 @@ profiles:
     challenges_domain: fqdn
     kubeconfig: path/to/kubeconfig
     kubecontext: damctf-cluster
+    s3:
+      endpoint: x
+      region: x
+      accessKey: key
+      secretAccessKey: secret
 
   $PROFILE2: 
     ...
