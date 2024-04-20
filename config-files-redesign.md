@@ -9,10 +9,10 @@ registry:
   user: admin
   pass: admin
   # or alternatively (not both above and below)
-  build:
+  build: # needs pull+push
     user:
     pass:
-  cluster:
+  cluster: # only needs pull
     user:
     pass:
 
