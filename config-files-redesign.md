@@ -99,3 +99,15 @@ pods:
           http: subdomain:port # or fqdn
     volume: /path/in/container # optional; provider-dependent
 ```
+
+## dir structure
+
+```yaml
+examplerepo/
+  rcds.yaml
+  misc/   # category name is inferred from folder structure
+    foo/  # challenge name is not, its set in the yaml
+      challenge.yaml
+    bar/
+      challenge.yaml
+```
