@@ -92,7 +92,8 @@ pods:
     resources: # optional; see global config, also TBD
     replicas: num # default: 1?
     ports:
-      # 1 port per entry
+      # list of ports/external mapping, one entry per port
+      # this is required, why would you have a chal or supporting pod without a port
       - internal: number
         expose: # if should be public
           tcp: port
