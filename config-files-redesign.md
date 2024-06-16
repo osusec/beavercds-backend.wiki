@@ -41,7 +41,7 @@ profiles:
     # or environment var (recommended): FRONTEND_TOKEN_$PROFILE=secretsecretsecret
     frontend_token: y
     challenges_domain: fqdn
-    kubeconfig: path/to/kubeconfig
+    kubeconfig: path/to/kubeconfig # optional, from KUBECONFIG / default location if not given
     kubecontext: damctf-cluster
     s3:
       endpoint: x
