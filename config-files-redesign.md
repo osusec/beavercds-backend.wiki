@@ -5,16 +5,13 @@ flag_regex: dam{[a-zA-Z...]}
 
 registry:
   domain: registry.example.com/damctf
-  # then environment variables e.g. REG_USER/REG_PASS
-  user: admin
-  pass: admin
-  # or alternatively (not both above and below)
   build: # needs pull+push
     user:
     pass:
   cluster: # only needs pull
     user:
     pass:
+  # also environment variables e.g. REG_USER/REG_PASS
 
 defaults:
   difficulty: 1 
