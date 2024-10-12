@@ -100,6 +100,7 @@ pods:
         expose: # if should be public
           tcp: port
           http: subdomain:port # or fqdn
+          # TODO: ^^ how do we differentiate subdomain from fqdn? should the base chal domain be templated?
     volume: /path/in/container # optional; provider-dependent
 ```
 
