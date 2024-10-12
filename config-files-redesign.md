@@ -61,7 +61,12 @@ TODO: JSON schema!
 ```yaml
 name: string
 author: person
-description: also string
+description: |
+  also string
+  
+  should support templating for different types of challenges:
+  nc {{ host }} {{ port }}
+  {{ url }}
 
 # used for point values in rcds.yaml
 # 0 for survey/rules chal?
