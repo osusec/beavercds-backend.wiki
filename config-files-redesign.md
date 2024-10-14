@@ -4,7 +4,7 @@
 flag_regex: dam{[a-zA-Z...]}
 
 registry:
-  domain: registry.example.com/damctf
+  domain: registry.example.com/damctf # .../challenge-image:profile
   build: # needs pull+push
     user:
     pass:
