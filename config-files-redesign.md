@@ -41,10 +41,11 @@ profiles:
     kubeconfig: path/to/kubeconfig # optional, from KUBECONFIG / default location if not given
     kubecontext: damctf-cluster
     s3:
+      bucket_name: thebucket
       endpoint: x
       region: x
-      accesskey: key
-      secretkey: secret
+      access_key: key
+      secret_key: secret
 
   $PROFILE2: 
     ...
