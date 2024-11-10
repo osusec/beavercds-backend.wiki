@@ -11,7 +11,7 @@ registry:
   cluster: # only needs pull
     user:
     pass:
-  # also environment variables e.g. REG_USER/REG_PASS
+  # or envvars (BEAVERCDS_REGISTRY_BUILD_USER= etc)
 
 defaults:
   difficulty: 1 
@@ -35,7 +35,7 @@ profiles:
   # configure per-environment credentials etc
   $PROFILE:
     frontend_url: x
-    # or environment var (recommended): FRONTEND_TOKEN_$PROFILE=secretsecretsecret
+    # or environment var (recommended): BEAVERCDS_PROFILES_[profile]_FRONTEND_URL=secretsecretsecret
     frontend_token: y
     challenges_domain: fqdn
     kubeconfig: path/to/kubeconfig # optional, from KUBECONFIG / default location if not given
