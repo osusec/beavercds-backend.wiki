@@ -82,9 +82,23 @@ flag:
   regex: /dam{[ab]+}/
   verifier: # program to verify flag validity (not shell scripts cause security, Haskell/OCaml? :P)
 
-# on-disk files or CI-generated zip of build artifacts?
+# provide static asset files from repo or from built container
 provide:
-  - file1
+  # reads thing.jpg from chal directory and shown as thing.jpg
+  - thing.jpg
+  
+  # copied from foo pod image and zipped together as things.zip
+  - from: foo
+    as: things.zip
+    include: 
+      - /lib/foo.so
+      - /bin/pwnme
+  
+  # copied from foo pod image and shown as thing2
+  - from: foo
+    as: thing2
+    include:
+      - /bin/otherthing
 
 # each individual pod is gonna allow only 1 container for now
 pods:
