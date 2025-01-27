@@ -1,12 +1,12 @@
 On deployment:
 
-```
-rcds/challenge
-rcds/category
-rcds/description:|-
-rcds/flag
+```yaml
+rcds/challenge:
+rcds/category:
+rcds/description: |-
+rcds/flag: 
 rcds/points: "{...}"
-rcds/files:|-
+rcds/files: |-
   https://some.s3.bucket/chal-name/file.py
   https://...
 ```
